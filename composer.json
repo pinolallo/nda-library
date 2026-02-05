@@ -1,0 +1,37 @@
+{
+    "name": "pino/nda-library",
+    "description": "Libreria PHP per la gestione di Accordi di Riservatezza (NDA) secondo il modello PINO API-GATEAPP",
+    "type": "library",
+    "version": "1.0.0",
+    "keywords": ["nda", "confidentiality", "agreement", "pino", "api", "compliance", "231"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "PINO S.r.l.",
+            "email": "info@pino.it"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5",
+        "phpstan/phpstan": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "PINO\\NDA\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PINO\\NDA\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse src --level=7"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
