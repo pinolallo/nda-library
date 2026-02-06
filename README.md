@@ -348,6 +348,6 @@ Il documento è disciplinato dalla legge italiana con competenza esclusiva del F
 
 ## 👥 Autori
 
-**PINO S.r.l.**
-- Via Mario Idiomi n.10/o, Milano
-- P.IVA: 05950330968
+**PINOSOFT**
+- Via Matteotti, 4
+- 20053 Rodano (MI)
